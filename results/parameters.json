@@ -1,0 +1,45 @@
+{
+  "static_maps": [
+    {
+      "width": 40,
+      "height": 30,
+      "wall_density": 0.22,
+      "weight_noise": 5,
+      "seed": 42
+    },
+    {
+      "width": 40,
+      "height": 30,
+      "wall_density": 0.1,
+      "weight_noise": 3,
+      "seed": 13
+    },
+    {
+      "width": 50,
+      "height": 40,
+      "wall_density": 0.3,
+      "weight_noise": 8,
+      "seed": 1
+    }
+  ],
+  "dynamic_map": {
+    "width": 35,
+    "height": 25,
+    "wall_density": 0.18,
+    "weight_noise": 4,
+    "seed": 7
+  },
+  "dynamic_random": {
+    "n_obstacles": 5,
+    "seed": 1,
+    "delay_frames": 8
+  },
+  "dynamic_schedule": {
+    "3": [
+      30,
+      3
+    ]
+  },
+  "timing_runs": 7,
+  "diagonal_corner_cutting": true
+}
